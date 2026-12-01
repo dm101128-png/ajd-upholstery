@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "ajd-upholstery",
+  "account_id": "634fc7f189179b29409c46220e8e5652",
   "compatibility_date": "2026-05-15",
   "compatibility_flags": ["nodejs_compat"],
   "main": "./worker/index.ts",
@@ -16,7 +17,8 @@
     {
       "binding": "DB",
       "database_name": "ajd-upholstery-quotes",
-      "database_id": "deb66ffc-cc09-4149-a611-e434b68137e4"
+      "database_id": "bc25904c-3359-44ac-b742-fb36ef85b297",
+      "migrations_dir": "drizzle"
     }
   ]
 }
