@@ -252,7 +252,7 @@ test("the supplied projects retain every photo and video in their selected categ
     ["Jet Ski", "Boats", "boats/jet-ski", 6, 2],
     ["Trailer Seats", "Custom Seats", "custom-seats/trailer-seats", 3, 0],
     ["Jeep Grand Cherokee", "Custom Seats", "custom-seats/jeep-grand-cherokee", 3, 2],
-    ["Corvette Red Interior", "Classic Cars", "classic-cars/corvette-red-interior", 4, 0],
+    ["Corvette Red Interior", "Classic Cars", "classic-cars/corvette-red-interior", 4, 1],
   ]) {
     const project = galleryProjects.find(item => item.title === title);
     assert.ok(project, `missing project: ${title}`);

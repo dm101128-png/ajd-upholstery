@@ -1061,6 +1061,13 @@ export const galleryProjects: GalleryItem[] = [
     width: 4096,
     height: 2304,
     category: "Classic Cars",
+    videos: [
+      {
+        src: "/our-work/classic-cars/corvette-red-interior/video-01.mp4",
+        poster: "/our-work/classic-cars/corvette-red-interior/cover.jpg",
+        title: "Corvette walkaround video",
+      },
+    ],
     photos: [
       {
         src: "/our-work/classic-cars/corvette-red-interior/cover.jpg",
