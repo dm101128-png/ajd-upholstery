@@ -14,7 +14,7 @@ export default function Home() {
       <section className="hero">
         <Image
           className="heroBg heroBgDesktop"
-          src="/work-interior.png"
+          src="/our-work/classic-cars/rolls-royce/front-seat-wide.jpg"
           alt=""
           fill
           priority
@@ -22,7 +22,7 @@ export default function Home() {
         />
         <Image
           className="heroBg heroBgMobile"
-          src="/shop-bench-work.png"
+          src="/our-work/classic-cars/rolls-royce/cover.jpg"
           alt=""
           fill
           priority
@@ -82,8 +82,6 @@ export default function Home() {
         <h2>Our Work</h2>
         <div className="previewGrid">
           <Image src="/work-interior.png" alt="Custom two-tone leather bucket seats and dash trim" width={1448} height={1086} />
-          <Image src="/work-door-panel.png" alt="Custom stitched leather door panel" width={1448} height={1086} />
-          <Image src="/work-vw-restoration.png" alt="Classic Volkswagen Beetle interior restoration" width={1086} height={1448} />
         </div>
         <Link className="textLink" href="/our-work">View the full gallery <span>→</span></Link>
       </section>

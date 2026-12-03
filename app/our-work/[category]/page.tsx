@@ -34,7 +34,7 @@ export default async function CategoryPage({ params }: Props) {
         {projects.map(project => <Link key={project.src} href={projectHref(project)} className="galleryCard">
           <Image src={project.src} alt={project.alt} width={project.width} height={project.height} />
           <span className="galleryCaption">{project.title}</span>
-          <span className="galleryPhotoCount">View project <span aria-hidden="true">→</span></span>
+          <span className="galleryPhotoCount">View the full gallery <span aria-hidden="true">→</span></span>
         </Link>)}
       </div> : <div className="galleryEmpty">
         <h2>{name} projects coming soon</h2>
