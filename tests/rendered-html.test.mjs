@@ -142,7 +142,7 @@ test("C10 follows Bronco under Big Trucks and retains all eight supplied interio
   const { stripTypeScriptTypes } = await import("node:module");
   const source = await readFile(new URL("../app/lib/gallery-items.ts", import.meta.url), "utf8");
   const { galleryProjects } = await import(`data:text/javascript;base64,${Buffer.from(stripTypeScriptTypes(source)).toString("base64")}`);
-  assert.deepEqual(galleryProjects.filter(p => p.category === "Classic Cars").map(p => p.title), ["Classic Rolls-Royce", "VW Bochito", "Corvette Red Interior"]);
+  assert.deepEqual(galleryProjects.filter(p => p.category === "Classic Cars").map(p => p.title), ["Classic Rolls-Royce", "VW Bochito", "Corvette Red Interior", "Classic Chevrolet Interior"]);
   assert.equal(galleryProjects.find(p => p.title === "Classic Rolls-Royce").photos.length, 19);
   assert.equal(galleryProjects.find(p => p.title === "Gray & Black Boat Upholstery").photos.length, 11);
   assert.equal(galleryProjects.find(p => p.title === "Custom Black Truck Interior").photos.length, 31);

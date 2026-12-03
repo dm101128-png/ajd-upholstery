@@ -1097,6 +1097,383 @@ export const galleryProjects: GalleryItem[] = [
       },
     ],
   },
+  {
+    "src": "/our-work/classic-cars/classic-chevrolet-interior/cover.jpg",
+    "title": "Classic Chevrolet Interior",
+    "alt": "Gray Chevrolet front seats, red dashboard, and a matching custom center console",
+    "width": 2000,
+    "height": 1500,
+    "category": "Classic Cars",
+    "photos": [
+      {
+        "src": "/our-work/classic-cars/classic-chevrolet-interior/cover.jpg",
+        "title": "Complete Chevrolet interior",
+        "alt": "Gray Chevrolet front seats, red dashboard, and a matching custom center console",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/our-work/classic-cars/classic-chevrolet-interior/embroidered-seat-backs.jpg",
+        "title": "Embroidered seat backs",
+        "alt": "Gray Chevrolet seat backs with red piping and embroidered Chevrolet emblems",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/our-work/classic-cars/classic-chevrolet-interior/headliner-and-rear-seat.jpg",
+        "title": "Headliner and rear seating",
+        "alt": "Gray stitched headliner above a matching rear bench in the classic Chevrolet",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/our-work/classic-cars/classic-chevrolet-interior/rear-cabin.jpg",
+        "title": "Rear cabin upholstery",
+        "alt": "Gray front seat backs, rear seating, and red accent trim viewed through the Chevrolet side window",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/our-work/classic-cars/classic-chevrolet-interior/open-door.jpg",
+        "title": "Coordinated door upholstery",
+        "alt": "Red classic Chevrolet with its gray upholstered door panel visible in the workshop",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/our-work/classic-cars/classic-chevrolet-interior/door-panel-detail.jpg",
+        "title": "Door panel detail",
+        "alt": "Gray Chevrolet door panel with a red accent strip and chrome handles",
+        "width": 2000,
+        "height": 1500
+      }
+    ]
+  },
+  {
+    "src": "/our-work/custom-seats/yamaha-motorcycle-seat/cover.jpg",
+    "title": "Yamaha Motorcycle Seat",
+    "alt": "Black and blue Yamaha motorcycle seat with honeycomb stitching and white Yamaha lettering",
+    "width": 2000,
+    "height": 1125,
+    "category": "Custom Seats",
+    "photos": [
+      {
+        "src": "/our-work/custom-seats/yamaha-motorcycle-seat/cover.jpg",
+        "title": "Custom Yamaha motorcycle seat",
+        "alt": "Black and blue Yamaha motorcycle seat with honeycomb stitching and white Yamaha lettering",
+        "width": 2000,
+        "height": 1125
+      },
+      {
+        "src": "/our-work/custom-seats/yamaha-motorcycle-seat/yamaha-embroidery.jpg",
+        "title": "Yamaha lettering and stitching",
+        "alt": "Close view of white Yamaha lettering beside honeycomb stitching on the motorcycle seat",
+        "width": 2000,
+        "height": 1125
+      },
+      {
+        "src": "/our-work/custom-seats/yamaha-motorcycle-seat/seat-profile.jpg",
+        "title": "Seat profile",
+        "alt": "Side profile of the black Yamaha motorcycle seat with blue accent panels",
+        "width": 2000,
+        "height": 1125
+      },
+      {
+        "src": "/our-work/custom-seats/yamaha-motorcycle-seat/opposite-side.jpg",
+        "title": "Opposite side detail",
+        "alt": "Opposite side of the Yamaha motorcycle seat showing blue trim and white contrast stitching",
+        "width": 2000,
+        "height": 1125
+      },
+      {
+        "src": "/our-work/custom-seats/yamaha-motorcycle-seat/top-view.jpg",
+        "title": "Top view of the seat",
+        "alt": "Overhead view of the Yamaha motorcycle seat and its stitched honeycomb panels",
+        "width": 1125,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/custom-seats/yamaha-motorcycle-seat/workbench-view.jpg",
+        "title": "Finished seat on the workbench",
+        "alt": "Wide view of the completed black and blue Yamaha motorcycle seat on the workshop bench",
+        "width": 2000,
+        "height": 1125
+      }
+    ]
+  },
+  {
+    "src": "/our-work/big-trucks/gmc-custom-interior/cover.jpg",
+    "title": "GMC Custom Interior",
+    "alt": "Black GMC front seats with red embroidery and contrast stitching installed in a burgundy truck",
+    "width": 1125,
+    "height": 2000,
+    "category": "Big Trucks",
+    "photos": [
+      {
+        "src": "/our-work/big-trucks/gmc-custom-interior/cover.jpg",
+        "title": "Installed GMC seat upholstery",
+        "alt": "Black GMC front seats with red embroidery and contrast stitching installed in a burgundy truck",
+        "width": 1125,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/big-trucks/gmc-custom-interior/embroidered-front-seat.jpg",
+        "title": "GMC embroidery and stitched panels",
+        "alt": "Black GMC seat with an embroidered red GMC emblem and geometric stitched panels",
+        "width": 1125,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/big-trucks/gmc-custom-interior/truck-and-cabin.jpg",
+        "title": "Truck and cabin overview",
+        "alt": "Burgundy GMC truck with the door open to show its custom black seat upholstery",
+        "width": 2000,
+        "height": 1125
+      },
+      {
+        "src": "/our-work/big-trucks/gmc-custom-interior/front-seating.jpg",
+        "title": "Coordinated front seating",
+        "alt": "Custom black GMC front seats and matching interior trim viewed through the open door",
+        "width": 1125,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/big-trucks/gmc-custom-interior/installed-door-panel.jpg",
+        "title": "Installed door panel",
+        "alt": "Black truck door panel with diamond stitching, chrome switches, and a wood accent insert",
+        "width": 1125,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/big-trucks/gmc-custom-interior/door-panel-workshop.jpg",
+        "title": "Door panel in the workshop",
+        "alt": "Black custom truck door panel with stitched inserts resting against a workshop wall",
+        "width": 1125,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/big-trucks/gmc-custom-interior/seat-bolster.jpg",
+        "title": "Seat bolster stitching",
+        "alt": "Close view of a smooth black seat bolster beside diamond-stitched upholstery",
+        "width": 1125,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/big-trucks/gmc-custom-interior/seat-edge.jpg",
+        "title": "Finished seat edge",
+        "alt": "Black upholstered seat edge with parallel rows of contrast stitching",
+        "width": 1125,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/big-trucks/gmc-custom-interior/bolster-detail.jpg",
+        "title": "Bolster and diamond panel detail",
+        "alt": "Detail of a black seat bolster and adjoining diamond-stitched center panel",
+        "width": 1125,
+        "height": 2000
+      }
+    ]
+  },
+  {
+    "src": "/our-work/custom-seats/black-diamond-stitched-seats/cover.jpg",
+    "title": "Black Diamond-Stitched Seats",
+    "alt": "Pair of black bucket seats with diamond-stitched centers and matching headrests",
+    "width": 1500,
+    "height": 2000,
+    "category": "Custom Seats",
+    "photos": [
+      {
+        "src": "/our-work/custom-seats/black-diamond-stitched-seats/cover.jpg",
+        "title": "Matching black seat pair",
+        "alt": "Pair of black bucket seats with diamond-stitched centers and matching headrests",
+        "width": 1500,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/custom-seats/black-diamond-stitched-seats/angled-seat-pair.jpg",
+        "title": "Angled view of the seat pair",
+        "alt": "Black bucket seats with diamond stitching viewed at an angle in the workshop",
+        "width": 1500,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/custom-seats/black-diamond-stitched-seats/front-seat-pair.jpg",
+        "title": "Front view of the seats",
+        "alt": "Front view of two black upholstered seats with diamond-stitched backs and cushions",
+        "width": 1500,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/custom-seats/black-diamond-stitched-seats/cushion-detail.jpg",
+        "title": "Cushion and bolster detail",
+        "alt": "Black seat cushion with contrast diamond stitching and a smooth upholstered bolster",
+        "width": 1500,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/custom-seats/black-diamond-stitched-seats/backrest-detail.jpg",
+        "title": "Backrest stitching",
+        "alt": "Close view of diamond stitching on a black seat back and cushion",
+        "width": 1500,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/custom-seats/black-diamond-stitched-seats/workshop-seat-pair.jpg",
+        "title": "Finished pair in the workshop",
+        "alt": "Matching black upholstered seats displayed together on the workshop floor",
+        "width": 1500,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/custom-seats/black-diamond-stitched-seats/headrest-detail.jpg",
+        "title": "Headrest stitching detail",
+        "alt": "Black upholstered headrest with double stitching beside the seat belt",
+        "width": 1500,
+        "height": 2000
+      }
+    ]
+  },
+  {
+    "src": "/our-work/big-trucks/ram-red-black-interior/cover.jpg",
+    "title": "RAM Red & Black Interior",
+    "alt": "Black RAM seats with red bolsters, embroidered emblems, and matching center-console trim",
+    "width": 2000,
+    "height": 1500,
+    "category": "Big Trucks",
+    "photos": [
+      {
+        "src": "/our-work/big-trucks/ram-red-black-interior/cover.jpg",
+        "title": "Installed RAM front seats",
+        "alt": "Black RAM seats with red bolsters, embroidered emblems, and matching center-console trim",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/our-work/big-trucks/ram-red-black-interior/front-seat.jpg",
+        "title": "Custom RAM seat",
+        "alt": "Black RAM bucket seat with red accent panels, embroidered emblem, and geometric stitching",
+        "width": 1440,
+        "height": 1794
+      },
+      {
+        "src": "/our-work/big-trucks/ram-red-black-interior/seat-profile.jpg",
+        "title": "RAM seat profile",
+        "alt": "Angled view of the black and red RAM seat showing the stitched cushion and backrest",
+        "width": 1440,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "src": "/our-work/custom-seats/chevrolet-bench-seats/cover.jpg",
+    "title": "Chevrolet Bench Seats",
+    "alt": "Black Chevrolet bench seat with embroidered bowtie emblems and contrast geometric stitching",
+    "width": 1024,
+    "height": 768,
+    "category": "Custom Seats",
+    "photos": [
+      {
+        "src": "/our-work/custom-seats/chevrolet-bench-seats/cover.jpg",
+        "title": "Chevrolet bench upholstery",
+        "alt": "Black Chevrolet bench seat with embroidered bowtie emblems and contrast geometric stitching",
+        "width": 1024,
+        "height": 768
+      },
+      {
+        "src": "/our-work/custom-seats/chevrolet-bench-seats/center-panel.jpg",
+        "title": "Diamond-stitched center panel",
+        "alt": "Black Chevrolet seat back with a diamond-stitched center panel and embroidered bowtie emblem",
+        "width": 1024,
+        "height": 768
+      }
+    ]
+  },
+  {
+    "src": "/our-work/custom-seats/red-black-custom-seat/cover.jpg",
+    "title": "Red & Black Custom Seat",
+    "alt": "Red bucket seat with black bolsters, honeycomb stitching, and an embroidered circular emblem",
+    "width": 1500,
+    "height": 2000,
+    "category": "Custom Seats",
+    "photos": [
+      {
+        "src": "/our-work/custom-seats/red-black-custom-seat/cover.jpg",
+        "title": "Red and black seat upholstery",
+        "alt": "Red bucket seat with black bolsters, honeycomb stitching, and an embroidered circular emblem",
+        "width": 1500,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/custom-seats/red-black-custom-seat/workshop-view.jpg",
+        "title": "Custom seat in the workshop",
+        "alt": "Red and black upholstered bucket seat displayed in the workshop",
+        "width": 480,
+        "height": 640
+      }
+    ]
+  },
+  {
+    "src": "/our-work/big-trucks/blue-truck-door-panels/cover.jpg",
+    "title": "Blue Truck Door Panels",
+    "alt": "Tan and brown upholstered door panel fitted to a blue truck door",
+    "width": 2000,
+    "height": 2000,
+    "category": "Big Trucks",
+    "photos": [
+      {
+        "src": "/our-work/big-trucks/blue-truck-door-panels/cover.jpg",
+        "title": "Two-tone truck door panel",
+        "alt": "Tan and brown upholstered door panel fitted to a blue truck door",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "src": "/our-work/big-trucks/blue-truck-door-panels/open-door.jpg",
+        "title": "Door panel and cabin view",
+        "alt": "Blue truck with its door open to show the tan and brown custom door upholstery",
+        "width": 2000,
+        "height": 2000
+      }
+    ]
+  },
+  {
+    "src": "/our-work/custom-seats/red-black-rear-interior/cover.jpg",
+    "title": "Red & Black Rear Interior",
+    "alt": "Rear bench with red stitched center panels, black bolsters, and matching upholstered console",
+    "width": 2000,
+    "height": 1500,
+    "category": "Custom Seats",
+    "photos": [
+      {
+        "src": "/our-work/custom-seats/red-black-rear-interior/cover.jpg",
+        "title": "Red and black rear seating",
+        "alt": "Rear bench with red stitched center panels, black bolsters, and matching upholstered console",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/our-work/custom-seats/red-black-rear-interior/rear-bench.jpg",
+        "title": "Rear bench and door trim",
+        "alt": "Black and red rear seating with geometric stitching and coordinated red door armrests",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/our-work/custom-seats/red-black-rear-interior/seat-stitching.jpg",
+        "title": "Rear seat stitching detail",
+        "alt": "Close view of red rear-seat panels with geometric stitching beside black upholstery",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/our-work/custom-seats/red-black-rear-interior/door-armrest.jpg",
+        "title": "Matching red door armrest",
+        "alt": "Red upholstered door armrest with contrast stitching, black trim, and a wood accent insert",
+        "width": 2000,
+        "height": 1500
+      }
+    ]
+  },
 ];
 
 export function categorySlug(category: GalleryCategory) {
